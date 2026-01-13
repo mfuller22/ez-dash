@@ -11,5 +11,5 @@ sharepy
 requests
 bs4
 datetime
-bokeh==2.0.0
+bokeh==3.8.2
 xlrd
